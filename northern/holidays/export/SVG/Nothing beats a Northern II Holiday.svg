@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #c33;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        font-family: SourceSerifRoman-Semibold, 'Source Serif Variable';
+        font-variation-settings: 'wght' 600;
+        font-weight: 600;
+      }
+
+      .cls-1, .cls-3 {
+        font-size: 174.53px;
+      }
+
+      .cls-2, .cls-4 {
+        font-size: 98.75px;
+      }
+
+      .cls-5 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-6 {
+        letter-spacing: .01em;
+      }
+
+      .cls-7 {
+        letter-spacing: 0em;
+      }
+
+      .cls-8 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-9 {
+        letter-spacing: 0em;
+      }
+
+      .cls-10 {
+        fill: #1b679b;
+      }
+
+      .cls-11 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-12 {
+        letter-spacing: -.01em;
+      }
+    </style>
+  </defs>
+  <g id="Hold">
+    <ellipse id="Brand" cx="254.5" cy="262" rx="260.43" ry="125.82" transform="translate(-63.01 81.44) rotate(-16.21)"/>
+    <ellipse id="My" class="cls-10" cx="257.5" cy="255" rx="260.43" ry="125.82" transform="translate(-60.94 82) rotate(-16.21)"/>
+  </g>
+  <g id="Darling">
+    <g id="Northern_II_Holidays" data-name="Northern II Holidays">
+      <text class="cls-3" transform="translate(8.58 290.75) scale(.52 .99) skewX(-18.08)"><tspan class="cls-11" x="0" y="0">N</tspan><tspan x="123.22" y="0">o</tspan><tspan class="cls-6" x="220.43" y="0">r</tspan><tspan x="300.02" y="0">thern II</tspan></text>
+      <text class="cls-1" transform="translate(12.58 285.75) scale(.52 .99) skewX(-18.08)"><tspan class="cls-11" x="0" y="0">N</tspan><tspan x="123.22" y="0">o</tspan><tspan class="cls-6" x="220.43" y="0">r</tspan><tspan x="300.02" y="0">thern II</tspan></text>
+      <text class="cls-4" transform="translate(64.89 377.61) scale(.52 .99) skewX(-18.08)"><tspan class="cls-8" x="0" y="0">H</tspan><tspan class="cls-9" x="74.46" y="0">o</tspan><tspan x="128.87" y="0">li</tspan><tspan class="cls-5" x="189.79" y="0">d</tspan><tspan class="cls-12" x="246.08" y="0">ay</tspan><tspan class="cls-7" x="346.31" y="0">s</tspan></text>
+      <text class="cls-2" transform="translate(68.3 373.62) scale(.52 .99) skewX(-18.08)"><tspan class="cls-8" x="0" y="0">H</tspan><tspan class="cls-9" x="74.46" y="0">o</tspan><tspan x="128.87" y="0">li</tspan><tspan class="cls-5" x="189.79" y="0">d</tspan><tspan class="cls-12" x="246.08" y="0">ay</tspan><tspan class="cls-7" x="346.31" y="0">s</tspan></text>
+    </g>
+  </g>
+</svg>

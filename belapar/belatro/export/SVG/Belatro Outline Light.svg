@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Vector" xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #fff;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 6px;
+      }
+    </style>
+  </defs>
+  <g id="Logo">
+    <g id="Jesterhat">
+      <polygon class="cls-1" points="257.91 317.28 191.37 227.01 213.09 147.45 295.61 91.58 257.91 182.61 257.91 317.28"/>
+      <polyline class="cls-1" points="360.02 122.32 295.61 91.58 257.91 182.61 257.91 317.28 325.1 227.38 305.98 160.29 356.23 148.43"/>
+      <polyline class="cls-1" points="57.92 302.09 110.87 274.37 147.43 381.87 257.81 381.04 257.91 317.28 191.37 227.01 94.02 194.97 40.42 284.79"/>
+      <polyline class="cls-1" points="126.49 146.8 171.16 160.29 157.09 215.73 191.37 227.01 213.09 147.45 238.13 130.49 181.2 91.58 121.07 122.18"/>
+      <rect class="cls-1" x="147.07" y="381.04" width="110.74" height="39.38"/>
+      <rect class="cls-1" x="257.81" y="381.04" width="110.74" height="39.38"/>
+      <polyline class="cls-1" points="453.86 299.69 404.83 274.05 368.55 381.04 257.81 381.04 257.91 317.28 325.1 227.38 421.36 194.64 472.85 279.29"/>
+      <polygon class="cls-1" points="47.02 289.47 125.24 256.55 182.37 381.04 147.07 381.04 110.41 274.37 56.35 300.45 47.02 289.47"/>
+      <polyline class="cls-1" points="456.23 291.96 394.44 254.05 333.25 381.04 368.55 381.04 404.83 274.05 453.16 299.33"/>
+      <circle class="cls-1" cx="482.29" cy="308.32" r="29.71"/>
+      <circle class="cls-1" cx="384.7" cy="139.9" r="29.71"/>
+      <circle class="cls-1" cx="96.78" cy="140.46" r="29.71"/>
+      <circle class="cls-1" cx="29.71" cy="313.61" r="29.71"/>
+    </g>
+  </g>
+</svg>
